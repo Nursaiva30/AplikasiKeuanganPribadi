@@ -128,7 +128,7 @@ Objek OOP:
 
 ---
 
-## 📤 Ekspor PDF
+##  Ekspor PDF
 Program menggunakan library **iText**:
 
 ```java
